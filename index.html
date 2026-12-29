@@ -6,7 +6,7 @@
     <title>Proyecto Babel: Las Lenguas y sus Hablantes (Bloque A)</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <style>
         /* ==================== VARIABLES Y RESET ==================== */
         :root {
@@ -92,7 +92,7 @@
             padding: 2.5rem; border-radius: 12px; margin: 2.5rem 0; box-shadow: inset 0 0 20px rgba(0,0,0,0.8);
         }
         .text-analysis-box h4 { color: var(--secondary-neon); margin-top: 0; margin-bottom: 1.5rem; text-transform: uppercase; }
-        
+
         .blockquote-style {
             border-left: 4px solid var(--accent-gold); padding-left: 1.5rem; font-family: 'Space Mono', monospace;
             color: #cbd5e1; background: rgba(255, 215, 0, 0.05); padding: 1.5rem;
@@ -131,7 +131,7 @@
         .info-panel { flex: 1; min-width: 300px; display: flex; flex-direction: column; justify-content: center; padding: 20px; background: rgba(0, 240, 255, 0.05); border-radius: 15px; border: 1px solid var(--primary-neon); }
         svg path { fill: #1f2937; stroke: var(--primary-neon); stroke-width: 2; transition: all 0.3s; cursor: pointer; }
         svg path:hover { fill: var(--secondary-neon); filter: drop-shadow(0 0 15px var(--secondary-neon)); }
-        
+
         /* Match Game */
         .match-game { margin-top: 40px; display: flex; flex-direction: column; gap: 20px;}
         .terms-container, .defs-container { display: flex; flex-wrap: wrap; gap: 15px; }
@@ -170,6 +170,22 @@
         @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
         @keyframes shine { 100% { left: 200%; } }
         @keyframes pulseAlert { 0% { box-shadow: 0 0 0 0 rgba(0, 240, 255, 0.6); } 70% { box-shadow: 0 0 0 20px rgba(0, 240, 255, 0); } 100% { box-shadow: 0 0 0 0 rgba(0, 240, 255, 0); } }
+        #rosetta-section.hidden { display: none; }
+    </style>
+    <style>
+        :is(a[href],button,input,textarea,select,summary,[tabindex],[role="button"]):focus-visible {
+            outline: 3px solid #0e7490 !important;
+            outline-offset: 3px;
+            box-shadow: 0 0 0 3px #fff !important;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
     </style>
 </head>
 <body>
@@ -203,7 +219,7 @@
                 <i class="fa-solid fa-earth-europe neon-text" style="font-size: 7rem; margin-bottom: 30px;"></i>
                 <h1 class="neon-text" style="font-size: 4rem;">El Enigma de las Lenguas</h1>
                 <h3 style="color: var(--accent-gold); font-size: 1.8rem; margin-bottom: 2rem;">Bloque A: Las lenguas y sus hablantes (1º Bachillerato)</h3>
-                
+
                 <div class="theory-box" style="text-align: left; border-color: var(--accent-gold); font-size: 1.2rem;">
                     <p><strong>Agente, bienvenido a la Agencia de Inteligencia Lingüística.</strong> Tu misión de hoy te llevará a través de los siglos para desentrañar el origen, la evolución, la variedad y el marco legal de las lenguas de España y del mundo hispanohablante.</p>
                     <p class="mt-2">En este módulo táctico de alto rendimiento deberás analizar:</p>
@@ -216,7 +232,7 @@
                 </div>
 
                 <div style="background: rgba(255,51,102,0.1); border-left: 5px solid var(--danger); padding: 20px; text-align: left; margin-bottom: 40px; font-size: 1.1rem; border-radius: 0 10px 10px 0;">
-                    <i class="fa-solid fa-triangle-exclamation" style="color: var(--danger); font-size: 1.5rem; margin-right: 10px;"></i> 
+                    <i class="fa-solid fa-triangle-exclamation" style="color: var(--danger); font-size: 1.5rem; margin-right: 10px;"></i>
                     <strong>PROCEDIMIENTO DE LA MISIÓN:</strong> Navega secuencialmente por las pestañas superiores. Lee la teoría, visualiza los informes multimedia proyectados por tu instructor y resuelve todas las "Misiones de Campo" en tu cuaderno.
                 </div>
 
@@ -228,7 +244,7 @@
         <section id="screen-historia" class="screen">
             <div class="glass-panel">
                 <h2 class="neon-text-purple"><i class="fa-solid fa-timeline"></i> Fase 1: Desarrollo Sociohistórico Peninsular</h2>
-                
+
                 <div class="theory-box">
                     <p>La historia lingüística de la Península Ibérica es un inmenso mapa de invasiones, conquistas y convivencias. Cada civilización que pisó esta tierra dejó una huella imborrable en nuestro diccionario.</p>
                     <ul>
@@ -287,11 +303,11 @@
         <section id="screen-mundo" class="screen">
             <div class="glass-panel">
                 <h2 class="neon-text"><i class="fa-solid fa-globe"></i> Fase 2: El Español de América, el Sefardí y ELE</h2>
-                
+
                 <div class="theory-box">
                     <p>El español no se limitó a la Península Ibérica. Cruzó el océano en 1492 y hoy es la lengua materna de casi 500 millones de personas. El español no es una lengua uniforme y rígida, sino un gigantesco mosaico de variedades dialectales que enriquecen el idioma.</p>
                     <ul>
-                        <li><strong>El Español de América:</strong> Al llegar al continente americano, el español entró en contacto directo con cientos de lenguas indígenas avanzadas (náhuatl, quechua, guaraní, taíno, maya). Esto generó un riquísimo <em>sustrato indígena</em>, aportando al diccionario indigenismos que hoy son universales, como <em>patata, tomate, chocolate, huracán, canoa, tiburón, tiza, aguacate, cacao, cacique</em>. 
+                        <li><strong>El Español de América:</strong> Al llegar al continente americano, el español entró en contacto directo con cientos de lenguas indígenas avanzadas (náhuatl, quechua, guaraní, taíno, maya). Esto generó un riquísimo <em>sustrato indígena</em>, aportando al diccionario indigenismos que hoy son universales, como <em>patata, tomate, chocolate, huracán, canoa, tiburón, tiza, aguacate, cacao, cacique</em>.
                         <br><br>Sus principales rasgos fonéticos y morfosintácticos son:
                             <ul>
                                 <li>El <span class="highlight">seseo</span>: Pronunciar C/Z como S. Es común a TODA América, heredado de los colonizadores andaluces y canarios.</li>
@@ -307,14 +323,14 @@
 
                 <div class="text-analysis-box">
                     <h4 style="color: var(--primary-neon); font-size: 1.5rem;"><i class="fa-solid fa-microscope"></i> Base de Datos Cifrada: Textos Comparativos</h4>
-                    
+
                     <div class="blockquote-style">
                         <strong style="color: var(--accent-gold);">Texto A (Canción tradicional Sefardí transmitida oralmente):</strong><br><br>
                         "Yo m'enamorí d'un aire, d'un aire d'una mujer...<br>
                         Faselo por el Dio del sielo, no me fagas padeçer.<br>
                         Si te vas por los caminos, yo te vo a asperar."
                     </div>
-                    
+
                     <div class="blockquote-style">
                         <strong style="color: var(--accent-gold);">Texto B (Fragmento de diálogo, Literatura Argentina actual):</strong><br><br>
                         "—¿Vos te creés que sos el dueño del mundo, pibe?<br>
@@ -344,7 +360,7 @@
         <section id="screen-contacto" class="screen">
             <div class="glass-panel">
                 <h2 class="neon-text-gold"><i class="fa-solid fa-scale-balanced"></i> Fase 3: Fenómenos de Contacto y Derechos Lingüísticos</h2>
-                
+
                 <div class="theory-box">
                     <h3 style="margin-top:0; font-size: 1.6rem; color: var(--primary-neon);">1. Fenómenos de Contacto entre Lenguas</h3>
                     <p>Las lenguas no viven aisladas en urnas de cristal. Cuando dos lenguas conviven en un mismo territorio geográfico o en el cerebro de un mismo hablante, se producen colisiones, transferencias y préstamos:</p>
@@ -396,7 +412,7 @@
         <section id="screen-andalucia" class="screen">
             <div class="glass-panel">
                 <h2 class="neon-text" style="color: var(--success);"><i class="fa-brands fa-envira"></i> Fase 4: Las Hablas Andaluzas y la Destrucción de Prejuicios</h2>
-                
+
                 <div class="theory-box">
                     <p>Atención máxima, Agente. Entramos en un territorio plagado de mitos dañinos que tu misión exige destruir. <strong>El andaluz NO es un idioma independiente</strong> ni procede directamente del latín como el gallego o el catalán. Y por supuesto, <strong>NO es un castellano mal hablado, corrompido o deformado por la incultura</strong>.</p>
                     <p>El andaluz es una <strong>modalidad lingüística</strong> (un dialecto histórico) del español meridional, originado durante la repoblación del sur peninsular entre los siglos XIII y XV por gentes llegadas de Castilla, León y Aragón, que se mezclaron en la frontera.</p>
@@ -433,7 +449,7 @@
 
                 <div class="text-analysis-box" style="border-color: var(--success);">
                     <h4 style="color: var(--success); font-size: 1.5rem;"><i class="fa-solid fa-ear-listen"></i> Transcripciones de Campo</h4>
-                    
+
                     <div class="blockquote-style" style="border-color: var(--success); background: rgba(0, 255, 136, 0.05);">
                         <strong style="color: var(--success);">Registro 1 (Fonética figurada - Conversación informal en la costa gaditana):</strong><br><br>
                         "—Iyo, ¿uhtedeh habéih vihto ar arcarde nuebo?<br>
@@ -452,7 +468,7 @@
 
                 <h3 class="mt-2" style="font-size: 1.8rem; margin-top: 40px;"><i class="fa-solid fa-flask"></i> Laboratorio Interactivo: Clasificación Fonética Andaluza</h3>
                 <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 20px;">Demuestra tu rapidez analítica. Haz clic en una transcripción fonética del banco de palabras y luego haz clic en la caja de contención del fenómeno andaluz correspondiente para analizarla. (25 XP por cada clasificación correcta)</p>
-                
+
                 <div class="words-pool" id="andalucia-words">
                     <!-- Palabras inyectadas por JS -->
                 </div>
@@ -486,7 +502,7 @@
         <section id="screen-quiz" class="screen">
             <div class="glass-panel" style="border-color: var(--primary-neon);">
                 <h2 class="neon-text" style="font-size: 2.5rem; text-align: center;"><i class="fa-solid fa-server"></i> Fase 5: Simulador de Evaluación Final</h2>
-                
+
                 <p style="font-size: 1.2rem; text-align: center; margin-bottom: 30px;">Atención Agente. Todo tu conocimiento del Bloque A será puesto a prueba. Responde al interrogatorio seleccionando la respuesta correcta. (100 XP por acierto)</p>
 
                 <div id="quiz-container" style="background: rgba(0,0,0,0.6); padding: 40px; border-radius: 15px; border: 1px solid var(--glass-border); box-shadow: inset 0 0 30px rgba(0,0,0,0.8);">
@@ -504,8 +520,8 @@
                     <h2 class="neon-text-gold" style="text-align: center; font-size: 2.8rem; text-shadow: 0 0 20px var(--accent-gold);">
                         <i class="fa-solid fa-key"></i> La Cerradura Rosetta Constitucional
                     </h2>
-                    <p class="text-center" style="margin-bottom: 40px; font-size: 1.2rem;">Para desencriptar y acceder a tu Diploma Final de Misión, debes demostrar tu respeto absoluto a la pluralidad y la normalización lingüística. Configura los diales maestros con la traducción exacta de <strong>"HOLA / GRACIAS"</strong> en las cuatro lenguas amparadas por la cooficialidad en España.</p>
-                    
+                    <p class="text-center" style="margin-bottom: 40px; font-size: 1.2rem;">Para desencriptar y acceder a tu Diploma Final de Misión, debes demostrar tu respeto absoluto a la pluralidad y la normalización lingüística. Configura los diales maestros con la traducción exacta de <strong>"HOLA / GRACIAS"</strong> en las cuatro lenguas que aparecen a continuación.</p>
+
                     <div class="rosetta-grid">
                         <div class="lang-dial">
                             <h4 style="color: white; font-size: 1.5rem; letter-spacing: 2px;">Castellano</h4>
@@ -563,7 +579,7 @@
                 <i class="fa-solid fa-award" style="font-size: 8rem; color: var(--accent-gold); margin-bottom: 30px; text-shadow: 0 0 30px rgba(255,215,0,0.5);"></i>
                 <h1 class="neon-text-gold" style="font-size: 4rem; margin-bottom: 10px;">¡Misión Cumplida!</h1>
                 <h2 style="color: white; margin-bottom: 3rem; font-size: 2rem;">Diploma de Inteligencia Lingüística</h2>
-                
+
                 <div class="theory-box" style="text-align: left; border-color: var(--success); font-size: 1.25rem; line-height: 1.8; background: rgba(0, 255, 136, 0.05); padding: 2.5rem;">
                     <p style="margin-bottom: 15px;">Agente, has superado con éxito el Bloque A.</p>
                     <p style="margin-bottom: 15px;">Has demostrado un dominio táctico total sobre el desarrollo histórico del español, la infinita riqueza de las variedades dialectales de España y América, y el complejo marco legal que ampara nuestros derechos lingüísticos constitucionales frente a la diglosia.</p>
@@ -597,14 +613,15 @@
         const sections = document.querySelectorAll('.screen');
 
         function switchSection(targetId) {
+            if (targetId !== 'screen-intro' && !state.finished) startClock();
             sections.forEach(sec => sec.classList.remove('active'));
             navLinks.forEach(link => link.classList.remove('active'));
-            
+
             document.getElementById(targetId).classList.add('active');
-            
+
             const activeLink = document.querySelector(`#main-nav a[href="#${targetId}"]`);
             if(activeLink) activeLink.classList.add('active');
-            
+
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
@@ -617,18 +634,23 @@
         });
 
         function startTimerAndNavigate() {
+            switchSection('screen-historia');
+        }
+
+        function startClock() {
+            const start = Date.now();
             if(!state.timerInterval) {
                 state.timerInterval = setInterval(() => {
-                    state.timeElapsed++;
+                    state.timeElapsed = Math.floor((Date.now() - start) / 1000);
                     const m = Math.floor(state.timeElapsed / 60).toString().padStart(2, '0');
                     const s = (state.timeElapsed % 60).toString().padStart(2, '0');
                     document.getElementById('timer').innerText = `${m}:${s}`;
                 }, 1000);
             }
-            switchSection('screen-historia');
         }
 
         function updateScore(points) {
+            if (state.finished) return;
             state.score += points;
             const scoreEl = document.getElementById('score');
             scoreEl.innerText = state.score;
@@ -704,6 +726,7 @@
             andalucia: { title: "Mozárabe y Hablas Andaluzas", text: "Históricamente, este territorio fue la cuna de los dialectos romances cristianos bajo dominio árabe (el Mozárabe, origen de las Jarchas). Hoy es el hogar del andaluz, una modalidad dialectal histórica del castellano, profundamente innovadora en su fonética (seseo, yeísmo, pérdida de consonantes finales), con una fortísima y demostrada influencia en la formación del español de América." }
         };
 
+        const visitedRegions = new Set();
         function showMapInfo(regionId) {
             const data = mapData[regionId];
             document.getElementById('map-info-display').innerHTML = `
@@ -711,9 +734,12 @@
                     <h3 style="color: var(--primary-neon); margin-bottom: 15px; font-size: 1.6rem; border-bottom: 2px solid var(--primary-neon); padding-bottom: 10px;">${data.title}</h3>
                     <p style="color: #e2e8f0; line-height: 1.8; font-size: 1.1rem;">${data.text}</p>
                 </div>`;
-            document.querySelectorAll('svg path').forEach(p => p.style.fill = '#1f2937');
+            document.querySelectorAll('svg path[id^="region-"]').forEach(p => p.style.fill = '#1f2937');
             document.getElementById(`region-${regionId}`).style.fill = 'var(--secondary-neon)';
-            updateScore(20);
+            if (!visitedRegions.has(regionId)) {
+                visitedRegions.add(regionId);
+                updateScore(20);
+            }
         }
 
         // --- 4. ANDALUZ DRAG & DROP (Fase 4 - Click to Drop) ---
@@ -736,12 +762,15 @@
             const pool = document.getElementById('andalucia-words');
             if(!pool) return;
             let words = [...andaluciaWords].sort(() => Math.random() - 0.5);
-            
+
             words.forEach((w) => {
                 let el = document.createElement('div');
                 el.className = 'word-draggable'; el.innerText = w.word; el.dataset.trait = w.trait;
                 el.onclick = () => {
-                    document.querySelectorAll('.word-draggable').forEach(w => w.style.borderColor = 'var(--primary-neon)');
+                    pool.querySelectorAll('.word-draggable').forEach(w => {
+                    w.style.borderColor = 'var(--primary-neon)';
+                    w.style.boxShadow = '';
+                });
                     el.style.borderColor = 'var(--accent-gold)';
                     el.style.boxShadow = '0 0 15px var(--accent-gold)';
                     selectedAndaluciaWord = el;
@@ -765,9 +794,10 @@
                         selectedAndaluciaWord.style.borderColor = 'var(--danger)';
                         selectedAndaluciaWord.style.boxShadow = '0 0 15px var(--danger)';
                         updateScore(-10);
-                        selectedAndaluciaWord.style.transform = 'translateX(10px)';
-                        setTimeout(() => selectedAndaluciaWord.style.transform = 'translateX(-10px)', 100);
-                        setTimeout(() => selectedAndaluciaWord.style.transform = 'translateX(0)', 200);
+                        const word = selectedAndaluciaWord;
+                        word.style.transform = 'translateX(10px)';
+                        setTimeout(() => word.style.transform = 'translateX(-10px)', 100);
+                        setTimeout(() => word.style.transform = 'translateX(0)', 200);
                     }
                 };
             });
@@ -790,14 +820,14 @@
         function initQuiz() {
             if(!document.getElementById('quiz-question')) return;
             if(currentQIndex >= quizData.length) return;
-            
+
             const qData = quizData[currentQIndex];
             document.getElementById('quiz-question').innerText = `Evaluación en curso: Archivo ${currentQIndex + 1} de ${quizData.length}`;
             document.getElementById('quiz-text').innerText = qData.q;
-            
+
             const optsCont = document.getElementById('quiz-options');
             optsCont.innerHTML = '';
-            
+
             qData.opts.forEach((opt, idx) => {
                 let btn = document.createElement('button');
                 btn.className = 'quiz-btn'; btn.innerText = opt;
@@ -824,6 +854,7 @@
 
         // --- 6. BOSS FINAL (ROSETTA CONSTITUCIONAL) ---
         function checkBossLock() {
+            if (state.finished || currentQIndex < quizData.length) return;
             const cas = document.getElementById('dial-cas').value;
             const gal = document.getElementById('dial-gal').value;
             const cat = document.getElementById('dial-cat').value;
@@ -833,7 +864,8 @@
             // 1: Castellano, 2: Gallego (Ola/Grazas), 4: Catalán (Hola/Gràcies), 3: Euskera (Kaixo/Eskerrik asko)
             if(cas === "1" && gal === "2" && cat === "4" && eus === "3") {
                 errorMsg.style.display = 'none';
-                updateScore(1000); // Massive final bonus
+                updateScore(1000);
+                state.finished = true;
                 clearInterval(state.timerInterval);
                 document.getElementById('final-score').innerText = state.score;
                 const m = Math.floor(state.timeElapsed / 60).toString().padStart(2, '0');
@@ -897,7 +929,7 @@
                     conf.style.backgroundColor = ['#00f0ff', '#bc13fe', '#ffd700', '#00ff88'][Math.floor(Math.random()*4)];
                     conf.style.left = Math.random() * 100 + 'vw'; conf.style.top = '-20px'; conf.style.zIndex = '9999';
                     document.body.appendChild(conf);
-                    
+
                     conf.animate([
                         { transform: `translate3d(0,0,0) rotate(0deg)`, opacity: 1 },
                         { transform: `translate3d(${Math.random()*400 - 200}px, 100vh, 0) rotate(${Math.random()*720}deg)`, opacity: 0 }
@@ -910,8 +942,8 @@
 
         // INICIALIZACIÓN DE JUEGOS
         window.onload = () => {
-            initMatchGame(); 
-            initAndaluciaGame(); 
+            initMatchGame();
+            initAndaluciaGame();
             initQuiz();
         };
     </script>
